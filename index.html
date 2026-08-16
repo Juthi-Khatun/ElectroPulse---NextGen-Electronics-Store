@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroPulse - NextGen Electronics Store</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="top-bar">
+        <p>🚀 Summer Sale is Live! Get up to 40% OFF on premium gadgets. <u>Shop Deals</u></p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bolt-lightning"></i> Electro<span>Pulse</span>
+            </a>
+            
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search premium tech, gadgets...">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="nav-actions">
+                <div class="action-btn">
+                    <i class="fa-regular fa-user"></i>
+                    <span>Account</span>
+                </div>
+                <div class="action-btn cart-trigger" id="cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cart-count">0</span>
+                    <span>Cart</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">Next Generation Tech</span>
+            <h1>Upgrade Your Everyday Digital Experience</h1>
+            <p>Explore high-performance audio, sleek wearables, and smart desktop accessories engineered for perfection.</p>
+            <a href="#shop" class="btn-primary">Explore Products <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="main-layout" id="shop">
+        <!-- Sidebar Filter -->
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3><i class="fa-solid fa-sliders"></i> Categories</h3>
+                <ul class="category-list">
+                    <li class="cat-btn active" data-category="all">All Catalog</li>
+                    <li class="cat-btn" data-category="audio">Audio & Sound</li>
+                    <li class="cat-btn" data-category="wearables">Smart Wearables</li>
+                    <li class="cat-btn" data-category="accessories">Desktop Setup</li>
+                </ul>
+            </div>
+
+            <div class="promo-box">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h4>Free Shipping</h4>
+                <p>On all orders over $150. Fast doorstep delivery nationwide.</p>
+            </div>
+        </aside>
+
+        <!-- Products Grid Area -->
+        <main class="products-section">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <span id="product-count-text">Showing all items</span>
+            </div>
+            
+            <div class="products-grid" id="products-container">
+                <!-- Products dynamically rendered by JS -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Sliding Shopping Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+            <button class="close-btn" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-body" id="cart-items">
+            <!-- Dynamic Cart Items -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <p class="tax-note">Taxes and shipping calculated at checkout.</p>
+            <button class="checkout-btn">Proceed to Checkout <i class="fa-solid fa-lock"></i></button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Item added to your cart!</div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">Electro<span>Pulse</span></a>
+                <p>Delivering top-tier electronics and cutting-edge tech accessories to developers and creators world-wide.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Support Center</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ElectroPulse Inc. All rights reserved. Designed for Web Developers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
